@@ -1,0 +1,27 @@
+XDen Music - Kurulum Rehberi
+============================
+
+WINDOWS (onerilen): XDen-Music-Setup.exe  (kucuk, kurarken internetten indirir)
+  1. Dosyaya cift tikla.
+  2. Mavi "Windows bilgisayarinizi korudu" uyarisi cikarsa:
+     "Daha fazla bilgi" -> "Yine de calistir".
+  3. Dili ve kurulum klasorunu sec, "Kur" a bas.
+  4. Masaustundeki XDen Music simgesinden ac.
+  Not: Kurulum sirasinda internet gerekir; gereken her seyi kendisi indirir.
+
+WINDOWS (internetsiz): XDen-Music-Setup-Offline.exe
+  Her seyi icinde getiren tam kurulum. Ayni adimlar.
+
+WINDOWS (kurulumsuz): XDen-Music-Portable.exe
+  Cift tikla ve kullan. Kurulum yapmaz; USB bellekte de calisir.
+
+ANDROID: XDen-Music.apk
+  1. Dosyayi telefona at (WhatsApp, Drive, USB kablo vb.).
+  2. Dosyaya dokun. "Bilinmeyen kaynaklardan yuklemeye izin ver" sorulursa izin ver.
+  3. "Yukle" ye dokun.
+  4. Uygulama bildirim izni isterse izin ver (bildirimdeki muzik kontrolleri icin).
+
+PAYLASMAK ICIN
+  XDen-Music-Indir.zip dosyasini gonder ya da index.html sayfasini ac.
+
+Gelistirici: XDenAta  |  Sosyal Medya: https://lnk.bio/XDenAta  |  Bagis: https://lnk.at/XDenAta
