@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XDen Music · İndir / Download</title>
+<meta property="og:title" content="XDen Music">
+<meta property="og:description" content="Windows, Android, macOS ve Linux için ücretsiz müzik çalar.">
+<meta name="description" content="XDen Music — Windows, Android, macOS ve Linux için ücretsiz müzik çalar.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#121418; --bg2:#171a1f; --card:#1c1f25; --line:#2a2f37; --text:#e3e5e8; --text2:#a1a8b1; --accent:#1db98a; --accent2:#6d5dfc; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:"Segoe UI Variable","Segoe UI",system-ui,-apple-system,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+  a { color:inherit; }
+  .wrap { max-width:980px; margin:0 auto; padding:0 20px; }
+  header { padding:56px 0 34px; text-align:center; background:radial-gradient(900px 380px at 50% -40px, rgba(29,185,138,.22), transparent 70%), radial-gradient(700px 300px at 85% 0, rgba(109,93,252,.18), transparent 70%); }
+  .logo { width:96px; height:96px; border-radius:24px; box-shadow:0 18px 40px rgba(0,0,0,.45); }
+  h1 { font-size:clamp(32px,6vw,48px); margin:18px 0 6px; letter-spacing:-.02em; }
+  .lead { color:var(--text2); font-size:18px; margin:0 auto; max-width:560px; }
+  .lang { position:absolute; top:16px; right:16px; display:flex; gap:4px; background:var(--card); border:1px solid var(--line); border-radius:999px; padding:3px; }
+  .lang button { border:0; background:none; color:var(--text2); padding:6px 12px; border-radius:999px; cursor:pointer; font:inherit; font-size:13px; font-weight:600; }
+  .lang button.on { background:var(--bg2); color:var(--text); }
+  .main-btn { display:inline-flex; align-items:center; gap:12px; margin-top:28px; padding:16px 30px; border-radius:999px; background:var(--accent); color:#06281d; font-weight:700; font-size:18px; text-decoration:none; box-shadow:0 10px 30px rgba(29,185,138,.35); transition:transform .15s; }
+  .main-btn:hover { transform:translateY(-2px); }
+  .main-btn svg { width:22px; height:22px; }
+  .sub { color:var(--text2); font-size:13.5px; margin-top:12px; }
+  h2 { font-size:22px; margin:44px 0 16px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; }
+  .dl { display:flex; flex-direction:column; gap:6px; padding:18px; background:var(--card); border:1px solid var(--line); border-radius:16px; text-decoration:none; transition:border-color .15s, transform .15s; }
+  .dl:hover { border-color:var(--accent); transform:translateY(-2px); }
+  .dl b { font-size:16px; }
+  .dl span { color:var(--text2); font-size:13.5px; }
+  .dl .tag { align-self:flex-start; font-size:11.5px; font-weight:700; color:var(--accent); background:rgba(29,185,138,.12); padding:2px 9px; border-radius:999px; }
+  .dl.rec { border-color:rgba(29,185,138,.55); }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; }
+  .step { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 20px; }
+  .step h3 { margin:0 0 8px; font-size:16px; }
+  .step ol { margin:0; padding-left:20px; color:var(--text2); }
+  .step li { margin:5px 0; }
+  .feats { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; color:var(--text2); padding:0; list-style:none; }
+  .feats li { background:var(--bg2); border-radius:12px; padding:12px 14px; }
+  .feats li::before { content:"♫ "; color:var(--accent); }
+  footer { margin:56px 0 30px; padding-top:22px; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between; color:var(--text2); font-size:14px; }
+  footer a { text-decoration:none; font-weight:600; color:var(--text); }
+  .note { color:var(--text2); font-size:13px; margin-top:10px; }
+  .missing { opacity:.45; pointer-events:none; }
+  .links { display:flex; gap:10px; justify-content:center; margin-top:18px; flex-wrap:wrap; }
+  .links a { text-decoration:none; font-weight:600; font-size:14px; padding:8px 16px; border-radius:999px; background:var(--card); border:1px solid var(--line); }
+  .links a:hover { border-color:var(--accent); }
+  .links .donate { background:rgba(236,72,153,.14); border-color:rgba(236,72,153,.4); }
+</style>
+</head>
+<body>
+<div class="lang"><button data-l="tr">TR</button><button data-l="en">EN</button></div>
+<header>
+  <div class="wrap">
+    <img class="logo" src="icon.png" alt="">
+    <h1>XDen Music</h1>
+    <p class="lead" data-t="lead"></p>
+    <a class="main-btn" id="main" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg><span id="main-label"></span></a>
+    <div class="sub" id="main-sub"></div>
+    <div class="links"><a href="https://lnk.bio/XDenAta" target="_blank" rel="noopener" data-t="social"></a><a class="donate" href="https://lnk.at/XDenAta" target="_blank" rel="noopener" data-t="donate"></a></div>
+  </div>
+</header>
+<main class="wrap">
+  <h2 data-t="all"></h2>
+  <div class="grid">
+    <a class="dl rec" data-file="XDen-Music-Setup.exe"><span class="tag" data-t="recommended"></span><b>Windows · Setup</b><span data-t="winSetup"></span></a>
+    <a class="dl" data-file="XDen-Music-Setup-Offline.exe"><b>Windows · Offline Setup</b><span data-t="winOffline"></span></a>
+    <a class="dl" data-file="XDen-Music-Portable.exe"><b>Windows · Portable</b><span data-t="winPortable"></span></a>
+    <a class="dl" data-file="XDen-Music.apk"><b>Android · APK</b><span data-t="android"></span></a>
+    <a class="dl" data-file="XDen-Music-mac-arm64.dmg"><b>macOS · Apple Silicon</b><span>M1 / M2 / M3 / M4</span></a>
+    <a class="dl" data-file="XDen-Music-mac-x64.dmg"><b>macOS · Intel</b><span data-t="macIntel"></span></a>
+    <a class="dl" data-file="XDen-Music-linux.AppImage"><b>Linux · AppImage</b><span data-t="linux"></span></a>
+  </div>
+  <p class="note" data-t="free"></p>
+
+  <h2 data-t="how"></h2>
+  <div class="steps">
+    <div class="step"><h3>Windows</h3><ol data-t="stepsWin"></ol></div>
+    <div class="step"><h3>Android</h3><ol data-t="stepsAndroid"></ol></div>
+    <div class="step"><h3>macOS / Linux</h3><ol data-t="stepsOther"></ol></div>
+  </div>
+
+  <h2 data-t="features"></h2>
+  <ul class="feats" data-t="featList"></ul>
+
+  <footer>
+    <span>© XDenAta · <span data-t="dev"></span></span>
+    <span><a href="https://lnk.bio/XDenAta" target="_blank" rel="noopener" data-t="social"></a> &nbsp;·&nbsp; <a href="https://lnk.at/XDenAta" target="_blank" rel="noopener" data-t="donate"></a></span>
+  </footer>
+</main>
+<script>
+(function () {
+  var T = {
+    tr: {
+      lead: "Windows, Android, macOS ve Linux için ücretsiz, reklamsız, modern müzik çalar.",
+      all: "Tüm indirmeler", recommended: "Önerilen",
+      winSetup: "Küçük kurulum dosyası; uygulamayı kurarken indirir. Masaüstü ve Başlat menüsü kısayolu oluşturur.", winOffline: "İnternetsiz kurulum için her şeyi içinde getiren tam sürüm.",
+      winPortable: "Kurulum yok. İndir, çift tıkla, kullan.",
+      android: "Telefon ve tabletler için. Android 7 ve üzeri.",
+      macIntel: "Intel işlemcili Mac'ler", linux: "Çoğu Linux dağıtımında çalışır.",
+      free: "Küçük Setup gereken her şeyi kurulum sırasında kendisi indirir; ek bir program kurman gerekmez.",
+      how: "Nasıl kurulur?", features: "Özellikler", dev: "Geliştirici",
+      stepsWin: ["Setup dosyasını indir ve çift tıkla.", "Mavi uyarı çıkarsa “Daha fazla bilgi” → “Yine de çalıştır”.", "Dili ve kurulum klasörünü seç, “Kur”a bas.", "Masaüstündeki simgeden aç."],
+      stepsAndroid: ["APK dosyasını telefona indir.", "Dosyaya dokun; “Bilinmeyen kaynaklara izin ver” sorulursa izin ver.", "“Yükle”ye dokun ve uygulamayı aç.", "Bildirim izni sorulursa izin ver (müzik kontrolleri için)."],
+      stepsOther: ["macOS: .dmg dosyasını aç, uygulamayı Uygulamalar klasörüne sürükle. İlk açılışta sağ tık → Aç.", "Linux: AppImage dosyasına sağ tık → Özellikler → “Çalıştırılabilir” işaretle, sonra çift tıkla."],
+      featList: ["Kendi müziklerini ve kapak fotoğraflarını yükle; tarih ve süre görünür", "Oynatma listeleri, türler, renkler ve fotoğraflar", "Ekolayzer, bas ve frekans ayarları; ayarları dışa/içe aktar", "Android bildirim paneli ve Windows görev çubuğu mini oynatıcısı (sabitlenebilir)", "Kulaklık ve klavye medya tuşları", "İstatistikler: en çok dinlenenler, bugün ve dinleme dakikaları", "Kaldığın yerden devam (açılıp kapatılabilir), tekrar ve karıştır", "Uygulama adı ve fotoğrafını değiştir, ses yüzdesini göster/gizle", "Açık/koyu tema, fotoğraf veya GIF arka plan", "Tüm verileri yedekle ve geri yükle", "18 dil + dosyadan dil ekleme", "Küçük Setup, tam (offline) Setup ve kurulumsuz Portable"],
+      dlFor: "{os} için indir", social: "Sosyal Medya", donate: "♥ Bağış Yap", other: "Diğer sürümler aşağıda", notReady: "Bu dosya henüz yayınlanmadı"
+    },
+    en: {
+      lead: "A free, ad-free, modern music player for Windows, Android, macOS and Linux.",
+      all: "All downloads", recommended: "Recommended",
+      winSetup: "Small installer; downloads the app while installing. Creates desktop and Start menu shortcuts.", winOffline: "Full installer with everything included, for offline installs.",
+      winPortable: "No installation. Download, double-click, done.",
+      android: "For phones and tablets. Android 7 and newer.",
+      macIntel: "Macs with Intel processors", linux: "Works on most Linux distributions.",
+      free: "The small Setup downloads everything it needs during installation; nothing else to install.",
+      how: "How to install", features: "Features", dev: "Developer",
+      stepsWin: ["Download the Setup file and double-click it.", "If a blue warning appears: “More info” → “Run anyway”.", "Choose the language and install folder, then click “Install”.", "Open it from the desktop icon."],
+      stepsAndroid: ["Download the APK to your phone.", "Tap the file; allow “unknown sources” if asked.", "Tap “Install” and open the app.", "Allow notifications if asked (for music controls)."],
+      stepsOther: ["macOS: open the .dmg and drag the app to Applications. First launch: right-click → Open.", "Linux: right-click the AppImage → Properties → mark as executable, then double-click."],
+      featList: ["Upload your own music and cover photos; date added and length shown", "Playlists, genres, colors and photos", "Equalizer, bass and frequency settings; import/export presets", "Android notification panel and Windows taskbar mini player (pinnable)", "Headphone and keyboard media keys", "Statistics: most played, today and minutes listened", "Resume where you left off (can be turned off), repeat and shuffle", "Change the app name and photo, show/hide volume percentage", "Light/dark theme, photo or GIF background", "Back up and restore all your data", "18 languages + add languages from a file", "Small Setup, full (offline) Setup and no-install Portable"],
+      dlFor: "Download for {os}", social: "Social Media", donate: "♥ Donate", other: "Other versions below", notReady: "This file has not been published yet"
+    }
+  };
+  // GitHub Pages'te en son sürüme, yerel klasörde yanındaki dosyalara bağlanır
+  var base = "./";
+  var m = location.hostname.match(/^([^.]+)\.github\.io$/i);
+  if (m) {
+    var repo = location.pathname.split("/").filter(Boolean)[0] || (m[1] + ".github.io");
+    base = "https://github.com/" + m[1] + "/" + repo + "/releases/latest/download/";
+  }
+  var ua = navigator.userAgent, os = "Windows", file = "XDen-Music-Setup.exe";
+  if (/android/i.test(ua)) { os = "Android"; file = "XDen-Music.apk"; }
+  else if (/iphone|ipad|ipod/i.test(ua)) { os = "Windows"; file = "XDen-Music-Setup.exe"; }
+  else if (/mac/i.test(ua)) { os = "macOS"; file = "XDen-Music-mac-arm64.dmg"; }
+  else if (/linux/i.test(ua)) { os = "Linux"; file = "XDen-Music-linux.AppImage"; }
+  function setLang(l) {
+    var d = T[l];
+    document.documentElement.lang = l;
+    document.querySelectorAll("[data-t]").forEach(function (el) {
+      var v = d[el.getAttribute("data-t")];
+      if (Array.isArray(v)) el.innerHTML = v.map(function (x) { return "<li>" + x + "</li>"; }).join("");
+      else el.textContent = v;
+    });
+    document.getElementById("main-label").textContent = d.dlFor.replace("{os}", os);
+    document.getElementById("main-sub").textContent = d.other;
+    document.querySelectorAll(".lang button").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-l") === l); });
+    try { localStorage.setItem("xden-lang", l); } catch (e) {}
+  }
+  document.querySelectorAll("[data-file]").forEach(function (a) { a.href = base + a.getAttribute("data-file"); });
+  var main = document.getElementById("main");
+  main.href = base + file;
+  // GitHub Pages: son sürümde olmayan dosyaları soluk göster
+  if (m) {
+    var parts = base.split("/");
+    fetch("https://api.github.com/repos/" + parts[3] + "/" + parts[4] + "/releases/latest")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (rel) {
+        if (!rel || !rel.assets) return;
+        var names = rel.assets.map(function (a) { return a.name; });
+        document.querySelectorAll("[data-file]").forEach(function (a) {
+          if (names.indexOf(a.getAttribute("data-file")) < 0) a.classList.add("missing");
+        });
+        if (names.indexOf(file) < 0 && names.indexOf("XDen-Music-Setup.exe") >= 0) main.href = base + "XDen-Music-Setup.exe";
+      }).catch(function () {});
+  }
+  // Yerel klasörde olmayan dosyaları soluk göster
+  if (base === "./" && location.protocol !== "file:") {
+    document.querySelectorAll("[data-file]").forEach(function (a) {
+      fetch(a.href, { method: "HEAD" }).then(function (r) { if (!r.ok) a.classList.add("missing"); }).catch(function () {});
+    });
+  }
+  document.querySelectorAll(".lang button").forEach(function (b) { b.onclick = function () { setLang(b.getAttribute("data-l")); }; });
+  var saved = null; try { saved = localStorage.getItem("xden-lang"); } catch (e) {}
+  setLang(saved || ((navigator.language || "en").toLowerCase().indexOf("tr") === 0 ? "tr" : "en"));
+})();
+</script>
+</body>
+</html>
