@@ -5,7 +5,7 @@
 
 ## İndir
 
-- **Windows (Recommended):** [XDen-Music-Setup.exe](https://github.com/XDenAta/xden-music/releases/latest/download/XDen-Music-Setup.exe) · küçük kurulum, kurarken indirir
+- **Windows (Recommended):** [XDen-Music-Setup.exe](https://github.com/XDenAta/xden-music/releases/latest/download/XDen-Music-Setup.exe) · Small setup, downloads during installation.
 - **Windows (Offline):** [XDen-Music-Setup-Offline.exe](https://github.com/XDenAta/xden-music/releases/latest/download/XDen-Music-Setup-Offline.exe)
 - **Windows (Portable):** [XDen-Music-Portable.exe](https://github.com/XDenAta/xden-music/releases/latest/download/XDen-Music-Portable.exe)
 - **Android:** [XDen-Music.apk](https://github.com/XDenAta/xden-music/releases/latest/download/XDen-Music.apk)
