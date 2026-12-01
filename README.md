@@ -3,7 +3,7 @@
 <h1 align="center">XDen Music</h1>
 <p align="center">A free, ad-free, modern music player for Windows, Android, macOS and Linux.</p>
 
-## İndir
+## Download
 
 - **Windows (Recommended):** [XDen-Music-Setup.exe](https://github.com/XDenAta/xden-music/releases/latest/download/XDen-Music-Setup.exe) · Small setup, downloads during installation.
 - **Windows (Offline):** [XDen-Music-Setup-Offline.exe](https://github.com/XDenAta/xden-music/releases/latest/download/XDen-Music-Setup-Offline.exe)
